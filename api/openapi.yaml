@@ -1,0 +1,25 @@
+openapi: 3.0.0
+info:
+  title: Last Metro API
+  version: "0.1.0"
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: ok
+  /next-metro:
+    get:
+      summary: Next metro info (stub)
+      parameters:
+        - in: query
+          name: station
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: next metro info
+        '400':
+          description: missing station
