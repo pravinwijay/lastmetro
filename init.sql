@@ -9,4 +9,4 @@ ON CONFLICT (key) DO NOTHING;
 
 INSERT INTO config (key, value) VALUES
   ('metro.defaults', '{"line":"M1","headwayMin":3,"tz":"Europe/Paris"}')
-ON CONFLICT (key) DO NOTHING;
+ON CONFLICT (key) DO NOTHING;   
